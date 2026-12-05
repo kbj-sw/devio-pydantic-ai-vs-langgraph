@@ -1,5 +1,9 @@
 # devio-pydantic-ai-vs-langgraph
 
+## 元記事
+
+- https://dev.classmethod.jp/articles/pydantic-ai-vs-langgraph/
+
 ## このリポジトリについて
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
