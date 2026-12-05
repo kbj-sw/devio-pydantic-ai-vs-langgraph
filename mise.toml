@@ -1,0 +1,8 @@
+[env]
+AWS_DEFAULT_PROFILE = "your-profile"
+AWS_DEFAULT_REGION = "ap-northeast-1"
+
+_.python.venv = { path = ".venv", create = true }
+
+[tools]
+python = "3.13"

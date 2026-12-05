@@ -1,0 +1,19 @@
+[project]
+name = "pydantic-ai-vs-langgraph"
+version = "0.1.0"
+description = "LangGraph の過去記事と同じ題材を Pydantic AI で書き比べるサンプル"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic-ai-slim[bedrock,anthropic,openai]==2.51.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "N", "B", "UP", "C4", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
